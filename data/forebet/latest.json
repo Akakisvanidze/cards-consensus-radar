@@ -1,275 +1,8 @@
 {
   "source": "TipsAudit",
   "source_url": "https://tipsaudit.com",
-  "updated_at": "2026-12-10T19:04:36.749947+00:00",
+  "updated_at": "2026-12-11T09:55:30.476527+00:00",
   "matches": [
-    {
-      "fixture_id": 8836,
-      "home": "Aarhus",
-      "away": "Twente",
-      "league": "UEFA Conference League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 30.3,
-        "X": 28.0,
-        "2": 41.7
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/8836/aarhus-vs-twente-2026-12-10"
-    },
-    {
-      "fixture_id": 8853,
-      "home": "Brighton",
-      "away": "Monaco",
-      "league": "UEFA Conference League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 63.7,
-        "X": 22.1,
-        "2": 14.2
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/8853/brighton-vs-monaco-2026-12-10"
-    },
-    {
-      "fixture_id": 23125,
-      "home": "Leicester",
-      "away": "Sheffield Wednesday",
-      "league": "League One",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 61.2,
-        "X": 19.7,
-        "2": 19.1
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23125/leicester-vs-sheffield-wednesday-2026-12-10"
-    },
-    {
-      "fixture_id": 23126,
-      "home": "Red Bull Salzburg",
-      "away": "Sparta Praha",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 49.5,
-        "X": 23.1,
-        "2": 27.5
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23126/red-bull-salzburg-vs-sparta-praha-2026-12-10"
-    },
-    {
-      "fixture_id": 23127,
-      "home": "Lech Poznan",
-      "away": "Ferencvarosi TC",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 33.2,
-        "X": 26.8,
-        "2": 40.0
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23127/lech-poznan-vs-ferencvarosi-tc-2026-12-10"
-    },
-    {
-      "fixture_id": 23128,
-      "home": "Benfica",
-      "away": "OFI",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 90.1,
-        "X": 6.7,
-        "2": 3.2
-      },
-      "qualified": [
-        {
-          "market": "1",
-          "probability": 90.1
-        }
-      ],
-      "source_url": "https://tipsaudit.com/match/23128/benfica-vs-ofi-2026-12-10"
-    },
-    {
-      "fixture_id": 23129,
-      "home": "Bournemouth",
-      "away": "Plzen",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 75.3,
-        "X": 15.3,
-        "2": 9.4
-      },
-      "qualified": [
-        {
-          "market": "1",
-          "probability": 75.3
-        }
-      ],
-      "source_url": "https://tipsaudit.com/match/23129/bournemouth-vs-plzen-2026-12-10"
-    },
-    {
-      "fixture_id": 23131,
-      "home": "Levski Sofia",
-      "away": "Lillestrom",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 55.7,
-        "X": 24.9,
-        "2": 19.4
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23131/levski-sofia-vs-lillestrom-2026-12-10"
-    },
-    {
-      "fixture_id": 23132,
-      "home": "Lyon",
-      "away": "Union St. Gilloise",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 40.5,
-        "X": 27.4,
-        "2": 32.1
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23132/lyon-vs-union-st-gilloise-2026-12-10"
-    },
-    {
-      "fixture_id": 23133,
-      "home": "Real Sociedad",
-      "away": "Torreense",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 84.5,
-        "X": 10.3,
-        "2": 5.2
-      },
-      "qualified": [
-        {
-          "market": "1",
-          "probability": 84.5
-        }
-      ],
-      "source_url": "https://tipsaudit.com/match/23133/real-sociedad-vs-torreense-2026-12-10"
-    },
-    {
-      "fixture_id": 23134,
-      "home": "St. Truiden",
-      "away": "Ajax",
-      "league": "UEFA Conference League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 28.8,
-        "X": 24.9,
-        "2": 46.4
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23134/st-truiden-vs-ajax-2026-12-10"
-    },
-    {
-      "fixture_id": 23135,
-      "home": "FC Thun",
-      "away": "Gent",
-      "league": "UEFA Conference League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 30.7,
-        "X": 24.2,
-        "2": 45.1
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23135/fc-thun-vs-gent-2026-12-10"
-    },
-    {
-      "fixture_id": 23136,
-      "home": "Egnatia Rrogozhinë",
-      "away": "Kauno Žalgiris",
-      "league": "UEFA Conference League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 58.9,
-        "X": 23.4,
-        "2": 17.6
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23136/egnatia-rrogozhine-vs-kauno-zalgiris-2026-12-10"
-    },
-    {
-      "fixture_id": 23137,
-      "home": "Mjallby AIF",
-      "away": "Pafos",
-      "league": "UEFA Conference League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 41.7,
-        "X": 27.6,
-        "2": 30.7
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23137/mjallby-aif-vs-pafos-2026-12-10"
-    },
-    {
-      "fixture_id": 23138,
-      "home": "HNK Hajduk Split",
-      "away": "FC Nordsjaelland",
-      "league": "UEFA Conference League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 37.6,
-        "X": 27.3,
-        "2": 35.2
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23138/hnk-hajduk-split-vs-fc-nordsjaelland-2026-12-10"
-    },
-    {
-      "fixture_id": 23139,
-      "home": "Heart Of Midlothian",
-      "away": "Borac Banja Luka",
-      "league": "UEFA Conference League",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "probabilities": {
-        "1": 62.0,
-        "X": 21.4,
-        "2": 16.6
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23139/heart-of-midlothian-vs-borac-banja-luka-2026-12-10"
-    },
-    {
-      "fixture_id": 24709,
-      "home": "Cruz Azul",
-      "away": "Guadalajara Chivas",
-      "league": "Liga MX",
-      "kickoff": "2026-12-11T02:00:00+00:00",
-      "probabilities": {
-        "1": 43.4,
-        "X": 28.1,
-        "2": 28.5
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/24709/cruz-azul-vs-guadalajara-chivas-2026-12-11"
-    },
-    {
-      "fixture_id": 23350,
-      "home": "Adelaide United",
-      "away": "Macarthur",
-      "league": "A-League",
-      "kickoff": "2026-12-11T08:40:00+00:00",
-      "probabilities": {
-        "1": 39.2,
-        "X": 24.4,
-        "2": 36.4
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23350/adelaide-united-vs-macarthur-2026-12-11"
-    },
     {
       "fixture_id": 23351,
       "home": "Perth Glory",
@@ -277,9 +10,9 @@
       "league": "A-League",
       "kickoff": "2026-12-11T10:45:00+00:00",
       "probabilities": {
-        "1": 30.4,
-        "X": 25.0,
-        "2": 44.6
+        "1": 30.9,
+        "X": 26.7,
+        "2": 42.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23351/perth-glory-vs-melbourne-city-2026-12-11"
@@ -291,14 +24,14 @@
       "league": "Saudi Pro League",
       "kickoff": "2026-12-11T11:40:00+00:00",
       "probabilities": {
-        "1": 82.0,
-        "X": 10.2,
-        "2": 7.8
+        "1": 76.8,
+        "X": 12.3,
+        "2": 10.8
       },
       "qualified": [
         {
           "market": "1",
-          "probability": 82.0
+          "probability": 76.8
         }
       ],
       "source_url": "https://tipsaudit.com/match/19167/al-qadisiyah-fc-vs-al-fateh-2026-12-11"
@@ -310,14 +43,14 @@
       "league": "Saudi Pro League",
       "kickoff": "2026-12-11T14:50:00+00:00",
       "probabilities": {
-        "1": 8.5,
-        "X": 11.6,
-        "2": 80.0
+        "1": 7.4,
+        "X": 11.1,
+        "2": 81.5
       },
       "qualified": [
         {
           "market": "2",
-          "probability": 80.0
+          "probability": 81.5
         }
       ],
       "source_url": "https://tipsaudit.com/match/19172/al-kholood-vs-al-hilal-saudi-fc-2026-12-11"
@@ -329,9 +62,9 @@
       "league": "Süper Lig",
       "kickoff": "2026-12-11T17:00:00+00:00",
       "probabilities": {
-        "1": 35.8,
-        "X": 27.8,
-        "2": 36.4
+        "1": 36.9,
+        "X": 27.9,
+        "2": 35.2
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23352/corum-fk-vs-amed-2026-12-11"
@@ -357,26 +90,12 @@
       "league": "Ekstraklasa",
       "kickoff": "2026-12-11T17:00:00+00:00",
       "probabilities": {
-        "1": 24.5,
-        "X": 27.2,
-        "2": 48.4
+        "1": 24.8,
+        "X": 26.2,
+        "2": 49.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23732/wisla-plock-vs-rakow-czestochowa-2026-12-11"
-    },
-    {
-      "fixture_id": 19169,
-      "home": "Al-Ittihad FC",
-      "away": "Al-Ahli Jeddah",
-      "league": "Saudi Pro League",
-      "kickoff": "2026-12-11T17:30:00+00:00",
-      "probabilities": {
-        "1": 33.4,
-        "X": 23.7,
-        "2": 42.9
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/19169/al-ittihad-fc-vs-al-ahli-jeddah-2026-12-11"
     },
     {
       "fixture_id": 23354,
@@ -385,9 +104,9 @@
       "league": "2. Bundesliga",
       "kickoff": "2026-12-11T17:30:00+00:00",
       "probabilities": {
-        "1": 52.5,
-        "X": 23.0,
-        "2": 24.5
+        "1": 55.5,
+        "X": 22.1,
+        "2": 22.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23354/1-fc-magdeburg-vs-1-fc-nurnberg-2026-12-11"
@@ -399,12 +118,26 @@
       "league": "2. Bundesliga",
       "kickoff": "2026-12-11T17:30:00+00:00",
       "probabilities": {
-        "1": 48.5,
-        "X": 26.8,
-        "2": 24.8
+        "1": 48.4,
+        "X": 27.1,
+        "2": 24.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23355/arminia-bielefeld-vs-1-fc-kaiserslautern-2026-12-11"
+    },
+    {
+      "fixture_id": 19169,
+      "home": "Al-Ittihad FC",
+      "away": "Al-Ahli Jeddah",
+      "league": "Saudi Pro League",
+      "kickoff": "2026-12-11T17:30:00+00:00",
+      "probabilities": {
+        "1": 34.4,
+        "X": 24.5,
+        "2": 41.1
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/19169/al-ittihad-fc-vs-al-ahli-jeddah-2026-12-11"
     },
     {
       "fixture_id": 23356,
@@ -413,9 +146,9 @@
       "league": "3. Liga",
       "kickoff": "2026-12-11T18:00:00+00:00",
       "probabilities": {
-        "1": 57.0,
-        "X": 21.5,
-        "2": 21.5
+        "1": 58.3,
+        "X": 20.9,
+        "2": 20.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23356/fc-viktoria-koln-vs-fortuna-dusseldorf-2026-12-11"
@@ -427,9 +160,9 @@
       "league": "Romania Liga I",
       "kickoff": "2026-12-11T18:00:00+00:00",
       "probabilities": {
-        "1": 66.0,
-        "X": 19.7,
-        "2": 14.3
+        "1": 66.8,
+        "X": 19.5,
+        "2": 13.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23357/universitatea-cluj-vs-cfr-1907-cluj-2026-12-11"
@@ -441,9 +174,9 @@
       "league": "Austrian Bundesliga",
       "kickoff": "2026-12-11T18:30:00+00:00",
       "probabilities": {
-        "1": 28.9,
-        "X": 25.3,
-        "2": 45.8
+        "1": 25.4,
+        "X": 23.8,
+        "2": 50.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23358/austria-lustenau-vs-tsv-hartberg-2026-12-11"
@@ -455,9 +188,9 @@
       "league": "Ligue 2",
       "kickoff": "2026-12-11T19:00:00+00:00",
       "probabilities": {
-        "1": 61.5,
-        "X": 22.7,
-        "2": 15.8
+        "1": 62.0,
+        "X": 22.6,
+        "2": 15.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23359/nantes-vs-annecy-2026-12-11"
@@ -469,9 +202,9 @@
       "league": "Ligue 2",
       "kickoff": "2026-12-11T19:00:00+00:00",
       "probabilities": {
-        "1": 43.3,
-        "X": 26.3,
-        "2": 30.5
+        "1": 41.5,
+        "X": 26.1,
+        "2": 32.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23360/guingamp-vs-dijon-2026-12-11"
@@ -483,9 +216,9 @@
       "league": "Ligue 2",
       "kickoff": "2026-12-11T19:00:00+00:00",
       "probabilities": {
-        "1": 63.5,
-        "X": 22.3,
-        "2": 14.2
+        "1": 64.9,
+        "X": 22.7,
+        "2": 12.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23361/nancy-vs-clermont-foot-2026-12-11"
@@ -497,9 +230,9 @@
       "league": "Ligue 2",
       "kickoff": "2026-12-11T19:00:00+00:00",
       "probabilities": {
-        "1": 41.9,
-        "X": 26.2,
-        "2": 31.9
+        "1": 42.0,
+        "X": 27.4,
+        "2": 30.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23362/laval-vs-dunkerque-2026-12-11"
@@ -511,9 +244,9 @@
       "league": "Ligue 2",
       "kickoff": "2026-12-11T19:00:00+00:00",
       "probabilities": {
-        "1": 42.5,
-        "X": 27.3,
-        "2": 30.2
+        "1": 43.9,
+        "X": 27.7,
+        "2": 28.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23363/boulogne-vs-rodez-2026-12-11"
@@ -526,7 +259,7 @@
       "kickoff": "2026-12-11T19:30:00+00:00",
       "probabilities": {
         "1": 52.0,
-        "X": 26.1,
+        "X": 26.2,
         "2": 21.9
       },
       "qualified": [],
@@ -539,26 +272,12 @@
       "league": "Bundesliga",
       "kickoff": "2026-12-11T19:30:00+00:00",
       "probabilities": {
-        "1": 40.8,
-        "X": 27.0,
-        "2": 32.1
+        "1": 42.8,
+        "X": 26.6,
+        "2": 30.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23365/hamburger-sv-vs-fc-schalke-04-2026-12-11"
-    },
-    {
-      "fixture_id": 23731,
-      "home": "Legia Warszawa",
-      "away": "Pogon Szczecin",
-      "league": "Ekstraklasa",
-      "kickoff": "2026-12-11T19:30:00+00:00",
-      "probabilities": {
-        "1": 52.2,
-        "X": 25.3,
-        "2": 22.5
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23731/legia-warszawa-vs-pogon-szczecin-2026-12-11"
     },
     {
       "fixture_id": 24177,
@@ -567,12 +286,26 @@
       "league": "Segunda Division",
       "kickoff": "2026-12-11T19:30:00+00:00",
       "probabilities": {
-        "1": 56.4,
-        "X": 23.0,
-        "2": 20.6
+        "1": 52.1,
+        "X": 24.3,
+        "2": 23.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24177/almeria-vs-albacete-2026-12-11"
+    },
+    {
+      "fixture_id": 23731,
+      "home": "Legia Warszawa",
+      "away": "Pogon Szczecin",
+      "league": "Ekstraklasa",
+      "kickoff": "2026-12-11T19:30:00+00:00",
+      "probabilities": {
+        "1": 49.5,
+        "X": 27.0,
+        "2": 23.5
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/23731/legia-warszawa-vs-pogon-szczecin-2026-12-11"
     },
     {
       "fixture_id": 23366,
@@ -581,9 +314,9 @@
       "league": "Serie A",
       "kickoff": "2026-12-11T19:45:00+00:00",
       "probabilities": {
-        "1": 31.3,
-        "X": 24.7,
-        "2": 44.0
+        "1": 32.2,
+        "X": 25.9,
+        "2": 41.9
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23366/udinese-vs-frosinone-2026-12-11"
@@ -595,9 +328,9 @@
       "league": "Jupiler Pro League",
       "kickoff": "2026-12-11T19:45:00+00:00",
       "probabilities": {
-        "1": 62.0,
-        "X": 20.2,
-        "2": 17.8
+        "1": 61.0,
+        "X": 21.5,
+        "2": 17.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23367/genk-vs-oh-leuven-2026-12-11"
@@ -609,26 +342,12 @@
       "league": "Ligue 1",
       "kickoff": "2026-12-11T19:45:00+00:00",
       "probabilities": {
-        "1": 23.2,
-        "X": 24.4,
-        "2": 52.4
+        "1": 23.1,
+        "X": 25.1,
+        "2": 51.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23368/auxerre-vs-toulouse-2026-12-11"
-    },
-    {
-      "fixture_id": 23678,
-      "home": "Bolton",
-      "away": "Wrexham",
-      "league": "Championship",
-      "kickoff": "2026-12-11T20:00:00+00:00",
-      "probabilities": {
-        "1": 36.6,
-        "X": 28.1,
-        "2": 35.3
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23678/bolton-vs-wrexham-2026-12-11"
     },
     {
       "fixture_id": 24178,
@@ -637,12 +356,26 @@
       "league": "La Liga",
       "kickoff": "2026-12-11T20:00:00+00:00",
       "probabilities": {
-        "1": 23.9,
-        "X": 25.9,
-        "2": 50.2
+        "1": 23.7,
+        "X": 26.4,
+        "2": 49.9
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24178/elche-vs-sevilla-2026-12-11"
+    },
+    {
+      "fixture_id": 23678,
+      "home": "Bolton",
+      "away": "Wrexham",
+      "league": "Championship",
+      "kickoff": "2026-12-11T20:00:00+00:00",
+      "probabilities": {
+        "1": 33.6,
+        "X": 29.8,
+        "2": 36.6
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/23678/bolton-vs-wrexham-2026-12-11"
     },
     {
       "fixture_id": 23369,
@@ -651,9 +384,9 @@
       "league": "Primeira Liga",
       "kickoff": "2026-12-11T20:15:00+00:00",
       "probabilities": {
-        "1": 34.6,
-        "X": 30.2,
-        "2": 35.2
+        "1": 33.1,
+        "X": 30.4,
+        "2": 36.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23369/academico-viseu-vs-arouca-2026-12-11"
@@ -665,9 +398,9 @@
       "league": "Ecuador LigaPro",
       "kickoff": "2026-12-11T20:30:00+00:00",
       "probabilities": {
-        "1": 30.4,
-        "X": 26.7,
-        "2": 42.9
+        "1": 26.8,
+        "X": 25.9,
+        "2": 47.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24220/mushuc-runa-sc-vs-deportivo-cuenca-2026-12-11"
@@ -680,8 +413,8 @@
       "kickoff": "2026-12-12T04:00:00+00:00",
       "probabilities": {
         "1": 38.2,
-        "X": 28.0,
-        "2": 33.7
+        "X": 28.1,
+        "2": 33.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23370/auckland-vs-sydney-2026-12-12"
@@ -693,9 +426,9 @@
       "league": "J1 League",
       "kickoff": "2026-12-12T05:00:00+00:00",
       "probabilities": {
-        "1": 24.1,
+        "1": 24.2,
         "X": 25.8,
-        "2": 50.1
+        "2": 50.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23371/cerezo-osaka-vs-machida-zelvia-2026-12-12"
@@ -707,9 +440,9 @@
       "league": "J1 League",
       "kickoff": "2026-12-12T05:00:00+00:00",
       "probabilities": {
-        "1": 25.1,
-        "X": 27.8,
-        "2": 47.2
+        "1": 25.2,
+        "X": 27.7,
+        "2": 47.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23372/shimizu-s-pulse-vs-vissel-kobe-2026-12-12"
@@ -721,9 +454,9 @@
       "league": "K League 1",
       "kickoff": "2026-12-12T05:00:00+00:00",
       "probabilities": {
-        "1": 48.7,
-        "X": 26.2,
-        "2": 25.1
+        "1": 50.1,
+        "X": 25.8,
+        "2": 24.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24491/gwangju-fc-vs-seoul-e-land-fc-2026-12-12"
@@ -735,9 +468,9 @@
       "league": "A-League",
       "kickoff": "2026-12-12T06:00:00+00:00",
       "probabilities": {
-        "1": 27.8,
-        "X": 25.7,
-        "2": 46.5
+        "1": 27.9,
+        "X": 25.8,
+        "2": 46.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23373/central-coast-mariners-vs-brisbane-roar-2026-12-12"
@@ -749,9 +482,9 @@
       "league": "J1 League",
       "kickoff": "2026-12-12T07:00:00+00:00",
       "probabilities": {
-        "1": 55.2,
-        "X": 24.4,
-        "2": 20.4
+        "1": 55.0,
+        "X": 24.5,
+        "2": 20.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23637/gamba-osaka-vs-tokyo-verdy-2026-12-12"
@@ -764,7 +497,7 @@
       "kickoff": "2026-12-12T08:40:00+00:00",
       "probabilities": {
         "1": 48.2,
-        "X": 23.1,
+        "X": 23.0,
         "2": 28.8
       },
       "qualified": [],
@@ -792,8 +525,8 @@
       "kickoff": "2026-12-12T11:00:00+00:00",
       "probabilities": {
         "1": 55.8,
-        "X": 24.2,
-        "2": 20.0
+        "X": 24.3,
+        "2": 19.9
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23724/lnz-cherkasy-vs-bukovyna-2026-12-12"
@@ -805,9 +538,9 @@
       "league": "Croatia HNL",
       "kickoff": "2026-12-12T11:30:00+00:00",
       "probabilities": {
-        "1": 54.7,
-        "X": 24.3,
-        "2": 20.9
+        "1": 54.1,
+        "X": 24.9,
+        "2": 21.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23741/nk-slaven-belupo-vs-rudes-2026-12-12"
@@ -838,9 +571,9 @@
       "league": "2. Bundesliga",
       "kickoff": "2026-12-12T12:00:00+00:00",
       "probabilities": {
-        "1": 38.5,
-        "X": 26.6,
-        "2": 34.9
+        "1": 38.2,
+        "X": 27.1,
+        "2": 34.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23641/holstein-kiel-vs-hannover-96-2026-12-12"
@@ -936,9 +669,9 @@
       "league": "Championship",
       "kickoff": "2026-12-12T12:30:00+00:00",
       "probabilities": {
-        "1": 14.6,
-        "X": 19.4,
-        "2": 65.9
+        "1": 13.2,
+        "X": 18.5,
+        "2": 68.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23675/preston-vs-middlesbrough-2026-12-12"
@@ -950,9 +683,9 @@
       "league": "Championship",
       "kickoff": "2026-12-12T12:30:00+00:00",
       "probabilities": {
-        "1": 64.1,
+        "1": 63.7,
         "X": 20.8,
-        "2": 15.1
+        "2": 15.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23679/qpr-vs-watford-2026-12-12"
@@ -964,9 +697,9 @@
       "league": "Championship",
       "kickoff": "2026-12-12T12:30:00+00:00",
       "probabilities": {
-        "1": 30.8,
-        "X": 30.0,
-        "2": 39.2
+        "1": 32.4,
+        "X": 30.1,
+        "2": 37.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23680/stoke-city-vs-west-brom-2026-12-12"
@@ -1006,9 +739,9 @@
       "league": "3. Liga",
       "kickoff": "2026-12-12T13:00:00+00:00",
       "probabilities": {
-        "1": 53.1,
-        "X": 24.6,
-        "2": 22.2
+        "1": 54.8,
+        "X": 24.8,
+        "2": 20.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23649/rot-weiss-essen-vs-msv-duisburg-2026-12-12"
@@ -1020,9 +753,9 @@
       "league": "3. Liga",
       "kickoff": "2026-12-12T13:00:00+00:00",
       "probabilities": {
-        "1": 57.1,
-        "X": 22.1,
-        "2": 20.8
+        "1": 56.0,
+        "X": 22.4,
+        "2": 21.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23650/fc-saarbrucken-vs-wurzburger-kickers-2026-12-12"
@@ -1034,9 +767,9 @@
       "league": "3. Liga",
       "kickoff": "2026-12-12T13:00:00+00:00",
       "probabilities": {
-        "1": 46.5,
-        "X": 24.3,
-        "2": 29.2
+        "1": 47.0,
+        "X": 24.2,
+        "2": 28.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23651/waldhof-mannheim-vs-ssv-jahn-regensburg-2026-12-12"
@@ -1104,9 +837,9 @@
       "league": "La Liga",
       "kickoff": "2026-12-12T13:00:00+00:00",
       "probabilities": {
-        "1": 35.6,
-        "X": 28.0,
-        "2": 36.3
+        "1": 35.4,
+        "X": 28.5,
+        "2": 36.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24180/levante-vs-alaves-2026-12-12"
@@ -1146,12 +879,40 @@
       "league": "Ekstraklasa",
       "kickoff": "2026-12-12T13:45:00+00:00",
       "probabilities": {
-        "1": 51.9,
-        "X": 23.3,
-        "2": 24.7
+        "1": 53.5,
+        "X": 22.7,
+        "2": 23.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23738/wieczysta-krakow-vs-radomiak-radom-2026-12-12"
+    },
+    {
+      "fixture_id": 24120,
+      "home": "Juve Stabia",
+      "away": "Padova",
+      "league": "Serie B",
+      "kickoff": "2026-12-12T14:00:00+00:00",
+      "probabilities": {
+        "1": 48.7,
+        "X": 27.3,
+        "2": 24.1
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/24120/juve-stabia-vs-padova-2026-12-12"
+    },
+    {
+      "fixture_id": 24121,
+      "home": "Mantova",
+      "away": "Benevento",
+      "league": "Serie B",
+      "kickoff": "2026-12-12T14:00:00+00:00",
+      "probabilities": {
+        "1": 44.5,
+        "X": 28.2,
+        "2": 27.3
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/24121/mantova-vs-benevento-2026-12-12"
     },
     {
       "fixture_id": 23657,
@@ -1160,9 +921,9 @@
       "league": "Serie A",
       "kickoff": "2026-12-12T14:00:00+00:00",
       "probabilities": {
-        "1": 35.9,
-        "X": 29.2,
-        "2": 34.8
+        "1": 35.6,
+        "X": 29.8,
+        "2": 34.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23657/cagliari-vs-venezia-2026-12-12"
@@ -1208,34 +969,6 @@
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23660/hnk-gorica-vs-istra-1961-2026-12-12"
-    },
-    {
-      "fixture_id": 24120,
-      "home": "Juve Stabia",
-      "away": "Padova",
-      "league": "Serie B",
-      "kickoff": "2026-12-12T14:00:00+00:00",
-      "probabilities": {
-        "1": 48.7,
-        "X": 27.3,
-        "2": 24.1
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/24120/juve-stabia-vs-padova-2026-12-12"
-    },
-    {
-      "fixture_id": 24121,
-      "home": "Mantova",
-      "away": "Benevento",
-      "league": "Serie B",
-      "kickoff": "2026-12-12T14:00:00+00:00",
-      "probabilities": {
-        "1": 44.5,
-        "X": 28.2,
-        "2": 27.3
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/24121/mantova-vs-benevento-2026-12-12"
     },
     {
       "fixture_id": 24493,
@@ -1300,9 +1033,9 @@
       "league": "Slovak Super Liga",
       "kickoff": "2026-12-12T14:30:00+00:00",
       "probabilities": {
-        "1": 36.6,
-        "X": 28.1,
-        "2": 35.3
+        "1": 38.9,
+        "X": 27.7,
+        "2": 33.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23664/skalica-vs-komarno-2026-12-12"
@@ -1356,9 +1089,9 @@
       "league": "Bundesliga",
       "kickoff": "2026-12-12T14:30:00+00:00",
       "probabilities": {
-        "1": 63.8,
-        "X": 19.1,
-        "2": 17.0
+        "1": 63.1,
+        "X": 19.3,
+        "2": 17.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23668/borussia-dortmund-vs-fc-augsburg-2026-12-12"
@@ -1370,16 +1103,11 @@
       "league": "Bundesliga",
       "kickoff": "2026-12-12T14:30:00+00:00",
       "probabilities": {
-        "1": 70.3,
-        "X": 16.5,
-        "2": 13.2
+        "1": 69.8,
+        "X": 16.8,
+        "2": 13.4
       },
-      "qualified": [
-        {
-          "market": "1",
-          "probability": 70.3
-        }
-      ],
+      "qualified": [],
       "source_url": "https://tipsaudit.com/match/23669/vfb-stuttgart-vs-union-berlin-2026-12-12"
     },
     {
@@ -1389,9 +1117,9 @@
       "league": "Bundesliga",
       "kickoff": "2026-12-12T14:30:00+00:00",
       "probabilities": {
-        "1": 25.9,
-        "X": 22.5,
-        "2": 51.6
+        "1": 26.8,
+        "X": 22.8,
+        "2": 50.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23670/1-fc-koln-vs-rb-leipzig-2026-12-12"
@@ -1403,9 +1131,9 @@
       "league": "Bundesliga",
       "kickoff": "2026-12-12T14:30:00+00:00",
       "probabilities": {
-        "1": 41.5,
-        "X": 24.7,
-        "2": 33.8
+        "1": 41.2,
+        "X": 25.1,
+        "2": 33.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23671/sc-paderborn-07-vs-sv-elversberg-2026-12-12"
@@ -1431,9 +1159,9 @@
       "league": "Championship",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 33.0,
-        "X": 24.6,
-        "2": 42.4
+        "1": 33.1,
+        "X": 24.3,
+        "2": 42.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23673/cardiff-vs-southampton-2026-12-12"
@@ -1445,9 +1173,9 @@
       "league": "Championship",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 69.8,
-        "X": 17.8,
-        "2": 12.3
+        "1": 67.8,
+        "X": 18.6,
+        "2": 13.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23674/west-ham-vs-bristol-city-2026-12-12"
@@ -1473,9 +1201,9 @@
       "league": "Championship",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 43.5,
-        "X": 27.6,
-        "2": 28.9
+        "1": 41.9,
+        "X": 28.4,
+        "2": 29.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23677/blackburn-vs-derby-2026-12-12"
@@ -1487,9 +1215,9 @@
       "league": "Championship",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 29.1,
-        "X": 26.8,
-        "2": 44.1
+        "1": 30.4,
+        "X": 27.0,
+        "2": 42.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23681/charlton-vs-swansea-2026-12-12"
@@ -1501,9 +1229,9 @@
       "league": "Championship",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 31.9,
-        "X": 28.7,
-        "2": 39.4
+        "1": 31.5,
+        "X": 29.4,
+        "2": 39.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23682/portsmouth-vs-birmingham-2026-12-12"
@@ -1627,9 +1355,9 @@
       "league": "League One",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 38.6,
+        "1": 39.1,
         "X": 25.9,
-        "2": 35.5
+        "2": 35.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23692/notts-county-vs-plymouth-2026-12-12"
@@ -1683,9 +1411,9 @@
       "league": "League Two",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 52.6,
-        "X": 24.7,
-        "2": 22.7
+        "1": 52.0,
+        "X": 24.8,
+        "2": 23.2
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23696/oldham-vs-gillingham-2026-12-12"
@@ -1697,9 +1425,9 @@
       "league": "League Two",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 34.4,
-        "X": 26.6,
-        "2": 39.0
+        "1": 33.6,
+        "X": 28.0,
+        "2": 38.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23697/shrewsbury-vs-port-vale-2026-12-12"
@@ -1753,8 +1481,8 @@
       "league": "League Two",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 37.0,
-        "X": 27.8,
+        "1": 37.2,
+        "X": 27.6,
         "2": 35.2
       },
       "qualified": [],
@@ -1781,9 +1509,9 @@
       "league": "Jupiler Pro League",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 44.1,
-        "X": 24.9,
-        "2": 31.0
+        "1": 43.5,
+        "X": 25.1,
+        "2": 31.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23703/kortrijk-vs-lommel-united-2026-12-12"
@@ -1795,9 +1523,9 @@
       "league": "Scottish Premiership",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 50.2,
+        "1": 49.6,
         "X": 25.6,
-        "2": 24.2
+        "2": 24.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23704/kilmarnock-vs-dundee-2026-12-12"
@@ -1865,9 +1593,9 @@
       "league": "Premier League",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 31.0,
-        "X": 27.1,
-        "2": 41.9
+        "1": 30.4,
+        "X": 26.8,
+        "2": 42.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23709/fulham-vs-brentford-2026-12-12"
@@ -1879,9 +1607,9 @@
       "league": "Premier League",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 26.5,
-        "X": 26.5,
-        "2": 47.1
+        "1": 26.2,
+        "X": 26.8,
+        "2": 47.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23710/ipswich-vs-newcastle-2026-12-12"
@@ -1893,9 +1621,9 @@
       "league": "Premier League",
       "kickoff": "2026-12-12T15:00:00+00:00",
       "probabilities": {
-        "1": 53.2,
-        "X": 24.5,
-        "2": 22.2
+        "1": 52.1,
+        "X": 24.9,
+        "2": 22.9
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23711/liverpool-vs-leeds-2026-12-12"
@@ -1921,9 +1649,9 @@
       "league": "La Liga",
       "kickoff": "2026-12-12T15:15:00+00:00",
       "probabilities": {
-        "1": 58.9,
-        "X": 21.7,
-        "2": 19.5
+        "1": 59.2,
+        "X": 21.6,
+        "2": 19.2
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24190/villarreal-vs-rayo-vallecano-2026-12-12"
@@ -1977,9 +1705,9 @@
       "league": "Greek Super League",
       "kickoff": "2026-12-12T15:30:00+00:00",
       "probabilities": {
-        "1": 26.4,
-        "X": 27.6,
-        "2": 46.0
+        "1": 26.3,
+        "X": 27.9,
+        "2": 45.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23752/iraklis-1908-vs-aris-thessalonikis-2026-12-12"
@@ -2005,14 +1733,14 @@
       "league": "Süper Lig",
       "kickoff": "2026-12-12T16:00:00+00:00",
       "probabilities": {
-        "1": 4.4,
-        "X": 8.4,
-        "2": 87.2
+        "1": 4.2,
+        "X": 7.8,
+        "2": 88.0
       },
       "qualified": [
         {
           "market": "2",
-          "probability": 87.2
+          "probability": 88.0
         }
       ],
       "source_url": "https://tipsaudit.com/match/23716/eyupspor-vs-galatasaray-2026-12-12"
@@ -2032,20 +1760,6 @@
       "source_url": "https://tipsaudit.com/match/23717/gyori-eto-fc-vs-kisvarda-fc-2026-12-12"
     },
     {
-      "fixture_id": 23726,
-      "home": "Paris Saint Germain",
-      "away": "Paris FC",
-      "league": "Ligue 1",
-      "kickoff": "2026-12-12T16:15:00+00:00",
-      "probabilities": {
-        "1": 68.4,
-        "X": 17.2,
-        "2": 14.4
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23726/paris-saint-germain-vs-paris-fc-2026-12-12"
-    },
-    {
       "fixture_id": 24117,
       "home": "Cesena",
       "away": "Palermo",
@@ -2060,15 +1774,29 @@
       "source_url": "https://tipsaudit.com/match/24117/cesena-vs-palermo-2026-12-12"
     },
     {
+      "fixture_id": 23726,
+      "home": "Paris Saint Germain",
+      "away": "Paris FC",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-12T16:15:00+00:00",
+      "probabilities": {
+        "1": 68.8,
+        "X": 17.1,
+        "2": 14.1
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/23726/paris-saint-germain-vs-paris-fc-2026-12-12"
+    },
+    {
       "fixture_id": 23737,
       "home": "Motor Lublin",
       "away": "Widzew Łódź",
       "league": "Ekstraklasa",
       "kickoff": "2026-12-12T16:30:00+00:00",
       "probabilities": {
-        "1": 46.7,
-        "X": 25.6,
-        "2": 27.7
+        "1": 46.5,
+        "X": 25.9,
+        "2": 27.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23737/motor-lublin-vs-widzew-lodz-2026-12-12"
@@ -2109,8 +1837,8 @@
       "kickoff": "2026-12-12T17:00:00+00:00",
       "probabilities": {
         "1": 51.0,
-        "X": 22.3,
-        "2": 26.8
+        "X": 22.8,
+        "2": 26.2
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23728/fc-zurich-vs-grasshoppers-2026-12-12"
@@ -2122,8 +1850,8 @@
       "league": "Swiss Super League",
       "kickoff": "2026-12-12T17:00:00+00:00",
       "probabilities": {
-        "1": 64.2,
-        "X": 18.5,
+        "1": 64.5,
+        "X": 18.1,
         "2": 17.3
       },
       "qualified": [],
@@ -2180,24 +1908,43 @@
       "probabilities": {
         "1": 41.3,
         "X": 26.9,
-        "2": 31.7
+        "2": 31.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23742/raal-la-louviere-vs-antwerp-2026-12-12"
     },
     {
-      "fixture_id": 19170,
-      "home": "Al-Nassr",
-      "away": "Al Shabab",
-      "league": "Saudi Pro League",
+      "fixture_id": 24181,
+      "home": "Malaga",
+      "away": "Barcelona",
+      "league": "La Liga",
       "kickoff": "2026-12-12T17:30:00+00:00",
       "probabilities": {
-        "1": 68.7,
-        "X": 16.0,
-        "2": 15.3
+        "1": 4.2,
+        "X": 6.5,
+        "2": 89.2
+      },
+      "qualified": [
+        {
+          "market": "2",
+          "probability": 89.2
+        }
+      ],
+      "source_url": "https://tipsaudit.com/match/24181/malaga-vs-barcelona-2026-12-12"
+    },
+    {
+      "fixture_id": 24194,
+      "home": "Oviedo",
+      "away": "Real Sociedad II",
+      "league": "Segunda Division",
+      "kickoff": "2026-12-12T17:30:00+00:00",
+      "probabilities": {
+        "1": 50.5,
+        "X": 26.1,
+        "2": 23.4
       },
       "qualified": [],
-      "source_url": "https://tipsaudit.com/match/19170/al-nassr-vs-al-shabab-2026-12-12"
+      "source_url": "https://tipsaudit.com/match/24194/oviedo-vs-real-sociedad-ii-2026-12-12"
     },
     {
       "fixture_id": 23744,
@@ -2206,9 +1953,9 @@
       "league": "Bundesliga",
       "kickoff": "2026-12-12T17:30:00+00:00",
       "probabilities": {
-        "1": 32.8,
-        "X": 24.0,
-        "2": 43.2
+        "1": 32.3,
+        "X": 24.1,
+        "2": 43.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23744/borussia-monchengladbach-vs-eintracht-frankfurt-2026-12-12"
@@ -2228,37 +1975,18 @@
       "source_url": "https://tipsaudit.com/match/23745/manchester-city-vs-chelsea-2026-12-12"
     },
     {
-      "fixture_id": 24181,
-      "home": "Malaga",
-      "away": "Barcelona",
-      "league": "La Liga",
+      "fixture_id": 19170,
+      "home": "Al-Nassr",
+      "away": "Al Shabab",
+      "league": "Saudi Pro League",
       "kickoff": "2026-12-12T17:30:00+00:00",
       "probabilities": {
-        "1": 4.7,
-        "X": 6.9,
-        "2": 88.4
-      },
-      "qualified": [
-        {
-          "market": "2",
-          "probability": 88.4
-        }
-      ],
-      "source_url": "https://tipsaudit.com/match/24181/malaga-vs-barcelona-2026-12-12"
-    },
-    {
-      "fixture_id": 24194,
-      "home": "Oviedo",
-      "away": "Real Sociedad II",
-      "league": "Segunda Division",
-      "kickoff": "2026-12-12T17:30:00+00:00",
-      "probabilities": {
-        "1": 49.7,
-        "X": 26.5,
-        "2": 23.8
+        "1": 68.7,
+        "X": 16.0,
+        "2": 15.3
       },
       "qualified": [],
-      "source_url": "https://tipsaudit.com/match/24194/oviedo-vs-real-sociedad-ii-2026-12-12"
+      "source_url": "https://tipsaudit.com/match/19170/al-nassr-vs-al-shabab-2026-12-12"
     },
     {
       "fixture_id": 23746,
@@ -2308,6 +2036,20 @@
       "source_url": "https://tipsaudit.com/match/23748/maritimo-vs-rio-ave-2026-12-12"
     },
     {
+      "fixture_id": 24494,
+      "home": "Sampdoria",
+      "away": "Vicenza Virtus",
+      "league": "Serie B",
+      "kickoff": "2026-12-12T18:30:00+00:00",
+      "probabilities": {
+        "1": 53.6,
+        "X": 27.0,
+        "2": 19.4
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/24494/sampdoria-vs-vicenza-virtus-2026-12-12"
+    },
+    {
       "fixture_id": 23749,
       "home": "Rapid Vienna",
       "away": "Ried",
@@ -2316,7 +2058,7 @@
       "probabilities": {
         "1": 76.9,
         "X": 13.7,
-        "2": 9.3
+        "2": 9.4
       },
       "qualified": [
         {
@@ -2339,20 +2081,6 @@
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23750/vasas-vs-ujpest-2026-12-12"
-    },
-    {
-      "fixture_id": 24494,
-      "home": "Sampdoria",
-      "away": "Vicenza Virtus",
-      "league": "Serie B",
-      "kickoff": "2026-12-12T18:30:00+00:00",
-      "probabilities": {
-        "1": 53.6,
-        "X": 27.0,
-        "2": 19.4
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/24494/sampdoria-vs-vicenza-virtus-2026-12-12"
     },
     {
       "fixture_id": 23751,
@@ -2389,9 +2117,9 @@
       "league": "2. Bundesliga",
       "kickoff": "2026-12-12T19:30:00+00:00",
       "probabilities": {
-        "1": 54.9,
-        "X": 21.9,
-        "2": 23.2
+        "1": 53.4,
+        "X": 22.3,
+        "2": 24.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23753/dynamo-dresden-vs-energie-cottbus-2026-12-12"
@@ -2422,9 +2150,9 @@
       "league": "Serie A",
       "kickoff": "2026-12-12T19:45:00+00:00",
       "probabilities": {
-        "1": 61.0,
-        "X": 23.3,
-        "2": 15.7
+        "1": 60.6,
+        "X": 23.5,
+        "2": 15.9
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23755/como-vs-bologna-2026-12-12"
@@ -2436,8 +2164,8 @@
       "league": "Jupiler Pro League",
       "kickoff": "2026-12-12T19:45:00+00:00",
       "probabilities": {
-        "1": 36.9,
-        "X": 26.9,
+        "1": 37.0,
+        "X": 26.8,
         "2": 36.2
       },
       "qualified": [],
@@ -2465,8 +2193,8 @@
       "kickoff": "2026-12-12T19:45:00+00:00",
       "probabilities": {
         "1": 24.2,
-        "X": 25.1,
-        "2": 50.7
+        "X": 25.0,
+        "2": 50.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23758/angers-vs-strasbourg-2026-12-12"
@@ -2492,9 +2220,9 @@
       "league": "Ligue 1",
       "kickoff": "2026-12-12T19:45:00+00:00",
       "probabilities": {
-        "1": 35.1,
-        "X": 27.9,
-        "2": 37.0
+        "1": 33.6,
+        "X": 28.3,
+        "2": 38.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23760/le-havre-vs-le-mans-2026-12-12"
@@ -2506,26 +2234,12 @@
       "league": "Ligue 1",
       "kickoff": "2026-12-12T19:45:00+00:00",
       "probabilities": {
-        "1": 41.0,
-        "X": 26.1,
-        "2": 33.0
+        "1": 41.9,
+        "X": 25.9,
+        "2": 32.2
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23761/nice-vs-lens-2026-12-12"
-    },
-    {
-      "fixture_id": 23762,
-      "home": "PEC Zwolle",
-      "away": "Excelsior",
-      "league": "Eredivisie",
-      "kickoff": "2026-12-12T20:00:00+00:00",
-      "probabilities": {
-        "1": 39.9,
-        "X": 27.3,
-        "2": 32.8
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23762/pec-zwolle-vs-excelsior-2026-12-12"
     },
     {
       "fixture_id": 24175,
@@ -2534,9 +2248,9 @@
       "league": "La Liga",
       "kickoff": "2026-12-12T20:00:00+00:00",
       "probabilities": {
-        "1": 69.3,
-        "X": 16.4,
-        "2": 14.3
+        "1": 69.9,
+        "X": 16.3,
+        "2": 13.9
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24175/real-betis-vs-racing-santander-2026-12-12"
@@ -2554,6 +2268,20 @@
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24191/las-palmas-vs-celta-de-vigo-ii-2026-12-12"
+    },
+    {
+      "fixture_id": 23762,
+      "home": "PEC Zwolle",
+      "away": "Excelsior",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-12T20:00:00+00:00",
+      "probabilities": {
+        "1": 40.1,
+        "X": 27.1,
+        "2": 32.8
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/23762/pec-zwolle-vs-excelsior-2026-12-12"
     },
     {
       "fixture_id": 23763,
@@ -2590,14 +2318,14 @@
       "league": "Ecuador LigaPro",
       "kickoff": "2026-12-12T21:30:00+00:00",
       "probabilities": {
-        "1": 74.7,
-        "X": 14.7,
-        "2": 10.5
+        "1": 81.3,
+        "X": 11.6,
+        "2": 7.0
       },
       "qualified": [
         {
           "market": "1",
-          "probability": 74.7
+          "probability": 81.3
         }
       ],
       "source_url": "https://tipsaudit.com/match/24221/orense-sc-vs-manta-fc-2026-12-12"
@@ -2609,9 +2337,9 @@
       "league": "Argentina Liga Profesional",
       "kickoff": "2026-12-12T22:00:00+00:00",
       "probabilities": {
-        "1": 21.3,
-        "X": 30.6,
-        "2": 48.1
+        "1": 21.6,
+        "X": 30.7,
+        "2": 47.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24610/river-plate-vs-rosario-central-2026-12-12"
@@ -2665,9 +2393,9 @@
       "league": "J1 League",
       "kickoff": "2026-12-13T05:00:00+00:00",
       "probabilities": {
-        "1": 47.4,
-        "X": 25.7,
-        "2": 26.9
+        "1": 45.2,
+        "X": 25.6,
+        "2": 29.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23765/sanfrecce-hiroshima-vs-kashima-2026-12-13"
@@ -2693,9 +2421,9 @@
       "league": "J1 League",
       "kickoff": "2026-12-13T05:00:00+00:00",
       "probabilities": {
-        "1": 46.5,
-        "X": 27.1,
-        "2": 26.5
+        "1": 46.0,
+        "X": 26.6,
+        "2": 27.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23767/kyoto-sanga-vs-jef-united-chiba-2026-12-13"
@@ -2721,9 +2449,9 @@
       "league": "J1 League",
       "kickoff": "2026-12-13T06:00:00+00:00",
       "probabilities": {
-        "1": 11.5,
-        "X": 20.2,
-        "2": 68.3
+        "1": 12.1,
+        "X": 20.6,
+        "2": 67.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23770/avispa-fukuoka-vs-fc-tokyo-2026-12-13"
@@ -2749,9 +2477,9 @@
       "league": "A-League",
       "kickoff": "2026-12-13T08:00:00+00:00",
       "probabilities": {
-        "1": 50.3,
-        "X": 24.5,
-        "2": 25.2
+        "1": 51.6,
+        "X": 24.1,
+        "2": 24.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23768/western-sydney-wanderers-vs-wellington-phoenix-2026-12-13"
@@ -2785,6 +2513,39 @@
       "source_url": "https://tipsaudit.com/match/24123/stal-mielec-vs-unia-skierniewice-2026-12-13"
     },
     {
+      "fixture_id": 23723,
+      "home": "Veres Rivne",
+      "away": "FC Kharkiv",
+      "league": "Ukraine Premier League",
+      "kickoff": "2026-12-13T11:00:00+00:00",
+      "probabilities": {
+        "1": 12.4,
+        "X": 21.7,
+        "2": 65.9
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/23723/veres-rivne-vs-fc-kharkiv-2026-12-13"
+    },
+    {
+      "fixture_id": 24124,
+      "home": "PSV Eindhoven",
+      "away": "Telstar",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-13T11:15:00+00:00",
+      "probabilities": {
+        "1": 89.6,
+        "X": 6.3,
+        "2": 4.2
+      },
+      "qualified": [
+        {
+          "market": "1",
+          "probability": 89.6
+        }
+      ],
+      "source_url": "https://tipsaudit.com/match/24124/psv-eindhoven-vs-telstar-2026-12-13"
+    },
+    {
       "fixture_id": 23733,
       "home": "Korona Kielce",
       "away": "Jagiellonia",
@@ -2797,25 +2558,6 @@
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23733/korona-kielce-vs-jagiellonia-2026-12-13"
-    },
-    {
-      "fixture_id": 24124,
-      "home": "PSV Eindhoven",
-      "away": "Telstar",
-      "league": "Eredivisie",
-      "kickoff": "2026-12-13T11:15:00+00:00",
-      "probabilities": {
-        "1": 87.9,
-        "X": 7.1,
-        "2": 5.0
-      },
-      "qualified": [
-        {
-          "market": "1",
-          "probability": 87.9
-        }
-      ],
-      "source_url": "https://tipsaudit.com/match/24124/psv-eindhoven-vs-telstar-2026-12-13"
     },
     {
       "fixture_id": 24125,
@@ -2838,9 +2580,9 @@
       "league": "Czech Liga",
       "kickoff": "2026-12-13T12:00:00+00:00",
       "probabilities": {
-        "1": 60.1,
-        "X": 21.8,
-        "2": 18.1
+        "1": 61.2,
+        "X": 21.5,
+        "2": 17.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24127/sigma-olomouc-vs-slovacko-2026-12-13"
@@ -2880,9 +2622,9 @@
       "league": "2. Bundesliga",
       "kickoff": "2026-12-13T12:30:00+00:00",
       "probabilities": {
-        "1": 26.3,
-        "X": 22.9,
-        "2": 50.8
+        "1": 25.9,
+        "X": 22.8,
+        "2": 51.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24130/spvgg-greuther-furth-vs-vfl-wolfsburg-2026-12-13"
@@ -2908,9 +2650,9 @@
       "league": "3. Liga",
       "kickoff": "2026-12-13T12:30:00+00:00",
       "probabilities": {
-        "1": 30.1,
-        "X": 25.4,
-        "2": 44.5
+        "1": 32.5,
+        "X": 25.5,
+        "2": 42.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24132/sg-sonnenhof-grossaspach-vs-alemannia-aachen-2026-12-13"
@@ -2978,14 +2720,14 @@
       "league": "La Liga",
       "kickoff": "2026-12-13T13:00:00+00:00",
       "probabilities": {
-        "1": 74.2,
+        "1": 74.1,
         "X": 16.1,
-        "2": 9.7
+        "2": 9.8
       },
       "qualified": [
         {
           "market": "1",
-          "probability": 74.2
+          "probability": 74.1
         }
       ],
       "source_url": "https://tipsaudit.com/match/24174/atletico-madrid-vs-valencia-2026-12-13"
@@ -3072,9 +2814,9 @@
       "league": "Eredivisie",
       "kickoff": "2026-12-13T13:30:00+00:00",
       "probabilities": {
-        "1": 28.7,
-        "X": 22.4,
-        "2": 48.9
+        "1": 28.6,
+        "X": 22.3,
+        "2": 49.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24141/groningen-vs-feyenoord-2026-12-13"
@@ -3086,26 +2828,12 @@
       "league": "Ekstraklasa",
       "kickoff": "2026-12-13T13:45:00+00:00",
       "probabilities": {
-        "1": 28.7,
-        "X": 25.8,
-        "2": 45.6
+        "1": 27.2,
+        "X": 25.3,
+        "2": 47.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23735/cracovia-krakow-vs-lech-poznan-2026-12-13"
-    },
-    {
-      "fixture_id": 23683,
-      "home": "Lincoln",
-      "away": "Norwich",
-      "league": "Championship",
-      "kickoff": "2026-12-13T14:00:00+00:00",
-      "probabilities": {
-        "1": 27.9,
-        "X": 24.4,
-        "2": 47.6
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/23683/lincoln-vs-norwich-2026-12-13"
     },
     {
       "fixture_id": 24118,
@@ -3175,9 +2903,9 @@
       "league": "Croatia HNL",
       "kickoff": "2026-12-13T14:00:00+00:00",
       "probabilities": {
-        "1": 49.2,
-        "X": 27.1,
-        "2": 23.7
+        "1": 48.4,
+        "X": 28.1,
+        "2": 23.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24144/hnk-hajduk-split-vs-hnk-rijeka-2026-12-13"
@@ -3203,9 +2931,9 @@
       "league": "Premier League",
       "kickoff": "2026-12-13T14:00:00+00:00",
       "probabilities": {
-        "1": 59.6,
-        "X": 23.2,
-        "2": 17.2
+        "1": 59.9,
+        "X": 23.0,
+        "2": 17.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24146/arsenal-vs-bournemouth-2026-12-13"
@@ -3217,9 +2945,9 @@
       "league": "Premier League",
       "kickoff": "2026-12-13T14:00:00+00:00",
       "probabilities": {
-        "1": 56.7,
-        "X": 23.5,
-        "2": 19.8
+        "1": 57.1,
+        "X": 23.4,
+        "2": 19.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24147/brighton-vs-everton-2026-12-13"
@@ -3231,12 +2959,26 @@
       "league": "Premier League",
       "kickoff": "2026-12-13T14:00:00+00:00",
       "probabilities": {
-        "1": 29.1,
-        "X": 30.9,
-        "2": 40.0
+        "1": 25.3,
+        "X": 30.0,
+        "2": 44.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24148/sunderland-vs-nottingham-forest-2026-12-13"
+    },
+    {
+      "fixture_id": 23683,
+      "home": "Lincoln",
+      "away": "Norwich",
+      "league": "Championship",
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "probabilities": {
+        "1": 27.9,
+        "X": 24.4,
+        "2": 47.6
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/23683/lincoln-vs-norwich-2026-12-13"
     },
     {
       "fixture_id": 24495,
@@ -3259,9 +3001,9 @@
       "league": "Slovak Super Liga",
       "kickoff": "2026-12-13T14:30:00+00:00",
       "probabilities": {
-        "1": 33.2,
+        "1": 32.4,
         "X": 23.6,
-        "2": 43.2
+        "2": 44.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24149/dukla-banska-bystrica-vs-fk-kosice-2026-12-13"
@@ -3273,9 +3015,9 @@
       "league": "Bundesliga",
       "kickoff": "2026-12-13T14:30:00+00:00",
       "probabilities": {
-        "1": 41.0,
-        "X": 25.9,
-        "2": 33.1
+        "1": 40.8,
+        "X": 26.0,
+        "2": 33.2
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24150/fsv-mainz-05-vs-sc-freiburg-2026-12-13"
@@ -3301,14 +3043,14 @@
       "league": "Jupiler Pro League",
       "kickoff": "2026-12-13T15:00:00+00:00",
       "probabilities": {
-        "1": 82.6,
+        "1": 82.5,
         "X": 10.0,
-        "2": 7.4
+        "2": 7.5
       },
       "qualified": [
         {
           "market": "1",
-          "probability": 82.6
+          "probability": 82.5
         }
       ],
       "source_url": "https://tipsaudit.com/match/24152/club-brugge-kv-vs-kvc-westerlo-2026-12-13"
@@ -3334,11 +3076,16 @@
       "league": "Greek Super League",
       "kickoff": "2026-12-13T15:00:00+00:00",
       "probabilities": {
-        "1": 10.9,
-        "X": 19.4,
-        "2": 69.7
+        "1": 10.8,
+        "X": 19.0,
+        "2": 70.2
       },
-      "qualified": [],
+      "qualified": [
+        {
+          "market": "2",
+          "probability": 70.2
+        }
+      ],
       "source_url": "https://tipsaudit.com/match/24155/atromitos-vs-olympiakos-piraeus-2026-12-13"
     },
     {
@@ -3362,9 +3109,9 @@
       "league": "Segunda Division",
       "kickoff": "2026-12-13T15:15:00+00:00",
       "probabilities": {
-        "1": 33.1,
-        "X": 29.0,
-        "2": 38.0
+        "1": 32.8,
+        "X": 29.5,
+        "2": 37.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24188/granada-cf-vs-girona-2026-12-13"
@@ -3390,9 +3137,9 @@
       "league": "Swiss Super League",
       "kickoff": "2026-12-13T15:30:00+00:00",
       "probabilities": {
-        "1": 61.6,
-        "X": 19.2,
-        "2": 19.3
+        "1": 63.3,
+        "X": 18.7,
+        "2": 18.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24157/fc-lugano-vs-fc-thun-2026-12-13"
@@ -3418,9 +3165,9 @@
       "league": "Primeira Liga",
       "kickoff": "2026-12-13T15:30:00+00:00",
       "probabilities": {
-        "1": 29.6,
-        "X": 27.9,
-        "2": 42.5
+        "1": 29.2,
+        "X": 28.9,
+        "2": 41.9
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24159/moreirense-vs-famalicao-2026-12-13"
@@ -3446,9 +3193,9 @@
       "league": "Romania Liga I",
       "kickoff": "2026-12-13T15:45:00+00:00",
       "probabilities": {
-        "1": 15.8,
-        "X": 26.0,
-        "2": 58.1
+        "1": 14.6,
+        "X": 25.8,
+        "2": 59.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24161/fc-voluntari-vs-dinamo-bucuresti-2026-12-13"
@@ -3474,9 +3221,9 @@
       "league": "Eliteserien",
       "kickoff": "2026-12-13T16:00:00+00:00",
       "probabilities": {
-        "1": 66.7,
-        "X": 16.5,
-        "2": 16.9
+        "1": 63.9,
+        "X": 17.5,
+        "2": 18.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24163/brann-vs-aalesund-2026-12-13"
@@ -3521,14 +3268,14 @@
       "league": "Eliteserien",
       "kickoff": "2026-12-13T16:00:00+00:00",
       "probabilities": {
-        "1": 83.4,
-        "X": 10.2,
-        "2": 6.4
+        "1": 84.0,
+        "X": 9.9,
+        "2": 6.1
       },
       "qualified": [
         {
           "market": "1",
-          "probability": 83.4
+          "probability": 84.0
         }
       ],
       "source_url": "https://tipsaudit.com/match/24166/rosenborg-vs-kfum-oslo-2026-12-13"
@@ -3657,12 +3404,40 @@
       "league": "Ligue 1",
       "kickoff": "2026-12-13T16:15:00+00:00",
       "probabilities": {
-        "1": 38.8,
-        "X": 25.8,
-        "2": 35.3
+        "1": 40.8,
+        "X": 25.5,
+        "2": 33.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24195/rennes-vs-monaco-2026-12-13"
+    },
+    {
+      "fixture_id": 24196,
+      "home": "1899 Hoffenheim",
+      "away": "Bayern München",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-13T16:30:00+00:00",
+      "probabilities": {
+        "1": 22.2,
+        "X": 20.1,
+        "2": 57.7
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/24196/1899-hoffenheim-vs-bayern-munchen-2026-12-13"
+    },
+    {
+      "fixture_id": 24197,
+      "home": "Coventry",
+      "away": "Aston Villa",
+      "league": "Premier League",
+      "kickoff": "2026-12-13T16:30:00+00:00",
+      "probabilities": {
+        "1": 24.1,
+        "X": 28.4,
+        "2": 47.5
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/24197/coventry-vs-aston-villa-2026-12-13"
     },
     {
       "fixture_id": 23736,
@@ -3677,34 +3452,6 @@
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23736/gks-katowice-vs-wisla-krakow-2026-12-13"
-    },
-    {
-      "fixture_id": 24196,
-      "home": "1899 Hoffenheim",
-      "away": "Bayern München",
-      "league": "Bundesliga",
-      "kickoff": "2026-12-13T16:30:00+00:00",
-      "probabilities": {
-        "1": 21.6,
-        "X": 19.6,
-        "2": 58.8
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/24196/1899-hoffenheim-vs-bayern-munchen-2026-12-13"
-    },
-    {
-      "fixture_id": 24197,
-      "home": "Coventry",
-      "away": "Aston Villa",
-      "league": "Premier League",
-      "kickoff": "2026-12-13T16:30:00+00:00",
-      "probabilities": {
-        "1": 24.3,
-        "X": 28.0,
-        "2": 47.7
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/24197/coventry-vs-aston-villa-2026-12-13"
     },
     {
       "fixture_id": 24198,
@@ -3741,9 +3488,9 @@
       "league": "Slovak Super Liga",
       "kickoff": "2026-12-13T17:00:00+00:00",
       "probabilities": {
-        "1": 44.2,
-        "X": 24.7,
-        "2": 31.1
+        "1": 43.0,
+        "X": 24.5,
+        "2": 32.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24200/slovan-bratislava-vs-dunajska-streda-2026-12-13"
@@ -3802,9 +3549,9 @@
       "league": "La Liga",
       "kickoff": "2026-12-13T17:30:00+00:00",
       "probabilities": {
-        "1": 62.6,
-        "X": 21.7,
-        "2": 15.6
+        "1": 63.0,
+        "X": 21.6,
+        "2": 15.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24189/real-sociedad-vs-getafe-2026-12-13"
@@ -3830,7 +3577,7 @@
       "league": "Jupiler Pro League",
       "kickoff": "2026-12-13T17:30:00+00:00",
       "probabilities": {
-        "1": 12.6,
+        "1": 12.7,
         "X": 18.6,
         "2": 68.8
       },
@@ -3873,8 +3620,8 @@
       "kickoff": "2026-12-13T18:15:00+00:00",
       "probabilities": {
         "1": 43.3,
-        "X": 26.9,
-        "2": 29.9
+        "X": 26.7,
+        "2": 30.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24206/gent-vs-st-truiden-2026-12-13"
@@ -3900,9 +3647,9 @@
       "league": "Romania Liga I",
       "kickoff": "2026-12-13T18:30:00+00:00",
       "probabilities": {
-        "1": 55.4,
-        "X": 25.2,
-        "2": 19.4
+        "1": 54.2,
+        "X": 25.8,
+        "2": 20.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24208/rapid-vs-uta-arad-2026-12-13"
@@ -3914,9 +3661,9 @@
       "league": "Bundesliga",
       "kickoff": "2026-12-13T18:30:00+00:00",
       "probabilities": {
-        "1": 24.8,
-        "X": 21.7,
-        "2": 53.5
+        "1": 25.5,
+        "X": 22.1,
+        "2": 52.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24209/werder-bremen-vs-bayer-leverkusen-2026-12-13"
@@ -3961,9 +3708,9 @@
       "league": "Premier League",
       "kickoff": "2026-12-13T19:00:00+00:00",
       "probabilities": {
-        "1": 29.3,
-        "X": 24.6,
-        "2": 46.1
+        "1": 29.4,
+        "X": 24.2,
+        "2": 46.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24211/crystal-palace-vs-manchester-united-2026-12-13"
@@ -3977,7 +3724,7 @@
       "probabilities": {
         "1": 71.4,
         "X": 17.1,
-        "2": 11.6
+        "2": 11.5
       },
       "qualified": [
         {
@@ -4022,14 +3769,14 @@
       "league": "La Liga",
       "kickoff": "2026-12-13T20:00:00+00:00",
       "probabilities": {
-        "1": 86.7,
+        "1": 86.8,
         "X": 8.4,
         "2": 4.9
       },
       "qualified": [
         {
           "market": "1",
-          "probability": 86.7
+          "probability": 86.8
         }
       ],
       "source_url": "https://tipsaudit.com/match/24187/real-madrid-vs-osasuna-2026-12-13"
@@ -4055,14 +3802,14 @@
       "league": "Primeira Liga",
       "kickoff": "2026-12-13T20:30:00+00:00",
       "probabilities": {
-        "1": 84.0,
-        "X": 10.4,
-        "2": 5.6
+        "1": 84.9,
+        "X": 9.8,
+        "2": 5.2
       },
       "qualified": [
         {
           "market": "1",
-          "probability": 84.0
+          "probability": 84.9
         }
       ],
       "source_url": "https://tipsaudit.com/match/24215/fc-porto-vs-estrela-2026-12-13"
@@ -4074,9 +3821,9 @@
       "league": "Ecuador LigaPro",
       "kickoff": "2026-12-13T21:30:00+00:00",
       "probabilities": {
-        "1": 24.2,
-        "X": 27.4,
-        "2": 48.3
+        "1": 23.9,
+        "X": 27.3,
+        "2": 48.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24217/macara-vs-aucas-2026-12-13"
@@ -4088,9 +3835,9 @@
       "league": "Ecuador LigaPro",
       "kickoff": "2026-12-13T21:30:00+00:00",
       "probabilities": {
-        "1": 23.2,
-        "X": 23.2,
-        "2": 53.6
+        "1": 23.9,
+        "X": 23.1,
+        "2": 53.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24218/universidad-catolica-vs-ldu-de-quito-2026-12-13"
@@ -4102,12 +3849,54 @@
       "league": "Peru Liga 1",
       "kickoff": "2026-12-13T22:00:00+00:00",
       "probabilities": {
-        "1": 44.1,
-        "X": 30.7,
-        "2": 25.1
+        "1": 44.8,
+        "X": 31.4,
+        "2": 23.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24222/alianza-lima-vs-universitario-2026-12-13"
+    },
+    {
+      "fixture_id": 24807,
+      "home": "Colon Santa Fe",
+      "away": "Deportivo Madryn",
+      "league": "Primera Nacional",
+      "kickoff": "2026-12-13T23:00:00+00:00",
+      "probabilities": {
+        "1": 49.7,
+        "X": 31.3,
+        "2": 18.9
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/24807/colon-santa-fe-vs-deportivo-madryn-2026-12-13"
+    },
+    {
+      "fixture_id": 23721,
+      "home": "Obolon'-Brovar",
+      "away": "Epitsentr Dunayivtsi",
+      "league": "Ukraine Premier League",
+      "kickoff": "2026-12-14T11:00:00+00:00",
+      "probabilities": {
+        "1": 29.5,
+        "X": 31.2,
+        "2": 39.3
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/23721/obolon-brovar-vs-epitsentr-dunayivtsi-2026-12-14"
+    },
+    {
+      "fixture_id": 24498,
+      "home": "Zlin",
+      "away": "Plzen",
+      "league": "Czech Liga",
+      "kickoff": "2026-12-14T16:00:00+00:00",
+      "probabilities": {
+        "1": 13.8,
+        "X": 19.7,
+        "2": 66.5
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/24498/zlin-vs-plzen-2026-12-14"
     },
     {
       "fixture_id": 24499,
@@ -4117,11 +3906,44 @@
       "kickoff": "2026-12-14T17:00:00+00:00",
       "probabilities": {
         "1": 15.4,
-        "X": 19.1,
+        "X": 19.0,
         "2": 65.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24499/gaziantep-fk-vs-besiktas-2026-12-14"
+    },
+    {
+      "fixture_id": 24500,
+      "home": "NK Lokomotiva Zagreb",
+      "away": "Dinamo Zagreb",
+      "league": "Croatia HNL",
+      "kickoff": "2026-12-14T17:00:00+00:00",
+      "probabilities": {
+        "1": 8.2,
+        "X": 13.2,
+        "2": 78.6
+      },
+      "qualified": [
+        {
+          "market": "2",
+          "probability": 78.6
+        }
+      ],
+      "source_url": "https://tipsaudit.com/match/24500/nk-lokomotiva-zagreb-vs-dinamo-zagreb-2026-12-14"
+    },
+    {
+      "fixture_id": 24501,
+      "home": "Chrobry Głogów",
+      "away": "Stal Rzeszów",
+      "league": "Poland I Liga",
+      "kickoff": "2026-12-14T17:00:00+00:00",
+      "probabilities": {
+        "1": 41.0,
+        "X": 27.2,
+        "2": 31.7
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/24501/chrobry-glogow-vs-stal-rzeszow-2026-12-14"
     },
     {
       "fixture_id": 24511,
@@ -4138,18 +3960,46 @@
       "source_url": "https://tipsaudit.com/match/24511/kifisia-vs-ofi-2026-12-14"
     },
     {
+      "fixture_id": 24497,
+      "home": "Oţelul",
+      "away": "Petrolul Ploiesti",
+      "league": "Romania Liga I",
+      "kickoff": "2026-12-14T17:30:00+00:00",
+      "probabilities": {
+        "1": 44.9,
+        "X": 27.1,
+        "2": 27.9
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/24497/otelul-vs-petrolul-ploiesti-2026-12-14"
+    },
+    {
       "fixture_id": 24512,
       "home": "Atalanta",
       "away": "Genoa",
       "league": "Serie A",
       "kickoff": "2026-12-14T17:30:00+00:00",
       "probabilities": {
-        "1": 53.5,
-        "X": 24.2,
+        "1": 53.6,
+        "X": 24.1,
         "2": 22.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24512/atalanta-vs-genoa-2026-12-14"
+    },
+    {
+      "fixture_id": 24514,
+      "home": "Teplice",
+      "away": "Sparta Praha",
+      "league": "Czech Liga",
+      "kickoff": "2026-12-14T18:00:00+00:00",
+      "probabilities": {
+        "1": 20.6,
+        "X": 23.0,
+        "2": 56.4
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/24514/teplice-vs-sparta-praha-2026-12-14"
     },
     {
       "fixture_id": 24186,
@@ -4158,9 +4008,9 @@
       "league": "Segunda Division",
       "kickoff": "2026-12-14T19:30:00+00:00",
       "probabilities": {
-        "1": 38.8,
-        "X": 28.6,
-        "2": 32.7
+        "1": 39.3,
+        "X": 28.4,
+        "2": 32.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24186/eldense-vs-fc-andorra-2026-12-14"
@@ -4200,9 +4050,9 @@
       "league": "La Liga",
       "kickoff": "2026-12-14T20:00:00+00:00",
       "probabilities": {
-        "1": 36.0,
+        "1": 37.3,
         "X": 30.4,
-        "2": 33.6
+        "2": 32.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24179/espanyol-vs-celta-vigo-2026-12-14"
@@ -4214,9 +4064,9 @@
       "league": "Premier League",
       "kickoff": "2026-12-14T20:00:00+00:00",
       "probabilities": {
-        "1": 20.0,
-        "X": 24.9,
-        "2": 55.1
+        "1": 20.1,
+        "X": 25.1,
+        "2": 54.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/24518/hull-city-vs-tottenham-2026-12-14"
@@ -4228,8 +4078,8 @@
       "league": "Primeira Liga",
       "kickoff": "2026-12-14T20:15:00+00:00",
       "probabilities": {
-        "1": 67.3,
-        "X": 19.1,
+        "1": 67.4,
+        "X": 19.0,
         "2": 13.6
       },
       "qualified": [],
@@ -4253,6 +4103,58 @@
         }
       ],
       "source_url": "https://tipsaudit.com/match/24619/manchester-city-vs-bradford-2026-12-15"
+    },
+    {
+      "fixture_id": 25040,
+      "home": "Frosinone",
+      "away": "Lazio",
+      "league": "Serie A",
+      "kickoff": "2026-12-18T17:30:00+00:00",
+      "probabilities": {
+        "1": 34.8,
+        "X": 25.4,
+        "2": 39.9
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/25040/frosinone-vs-lazio-2026-12-18"
+    },
+    {
+      "fixture_id": 25046,
+      "home": "Bayern München",
+      "away": "Werder Bremen",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-18T19:30:00+00:00",
+      "probabilities": {
+        "1": 79.1,
+        "X": 11.1,
+        "2": 9.8
+      },
+      "qualified": [
+        {
+          "market": "1",
+          "probability": 79.1
+        }
+      ],
+      "source_url": "https://tipsaudit.com/match/25046/bayern-munchen-vs-werder-bremen-2026-12-18"
+    },
+    {
+      "fixture_id": 25048,
+      "home": "Lecce",
+      "away": "Inter",
+      "league": "Serie A",
+      "kickoff": "2026-12-18T19:45:00+00:00",
+      "probabilities": {
+        "1": 9.8,
+        "X": 14.2,
+        "2": 76.1
+      },
+      "qualified": [
+        {
+          "market": "2",
+          "probability": 76.1
+        }
+      ],
+      "source_url": "https://tipsaudit.com/match/25048/lecce-vs-inter-2026-12-18"
     },
     {
       "fixture_id": 19219,
