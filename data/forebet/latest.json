@@ -1,22 +1,8 @@
 {
   "source": "TipsAudit",
   "source_url": "https://tipsaudit.com",
-  "updated_at": "2026-12-31T00:45:32.832676+00:00",
+  "updated_at": "2026-12-31T11:45:26.144228+00:00",
   "matches": [
-    {
-      "fixture_id": 27328,
-      "home": "Central Coast Mariners",
-      "away": "Melbourne City",
-      "league": "A-League",
-      "kickoff": "2026-12-31T08:00:00+00:00",
-      "probabilities": {
-        "1": 19.6,
-        "X": 22.4,
-        "2": 58.1
-      },
-      "qualified": [],
-      "source_url": "https://tipsaudit.com/match/27328/central-coast-mariners-vs-melbourne-city-2026-12-31"
-    },
     {
       "fixture_id": 23105,
       "home": "Al-Ettifaq",
@@ -24,8 +10,8 @@
       "league": "Saudi Pro League",
       "kickoff": "2026-12-31T13:10:00+00:00",
       "probabilities": {
-        "1": 50.8,
-        "X": 23.3,
+        "1": 50.2,
+        "X": 24.0,
         "2": 25.9
       },
       "qualified": [],
@@ -38,8 +24,8 @@
       "league": "Saudi Pro League",
       "kickoff": "2026-12-31T15:10:00+00:00",
       "probabilities": {
-        "1": 47.0,
-        "X": 24.0,
+        "1": 45.8,
+        "X": 25.2,
         "2": 29.0
       },
       "qualified": [],
@@ -52,9 +38,9 @@
       "league": "Saudi Pro League",
       "kickoff": "2026-12-31T17:00:00+00:00",
       "probabilities": {
-        "1": 65.8,
-        "X": 19.1,
-        "2": 15.1
+        "1": 65.4,
+        "X": 19.3,
+        "2": 15.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23106/al-ittihad-fc-vs-al-taawon-2026-12-31"
@@ -66,7 +52,7 @@
       "league": "A-League",
       "kickoff": "2027-01-01T04:00:00+00:00",
       "probabilities": {
-        "1": 46.7,
+        "1": 46.6,
         "X": 23.7,
         "2": 29.7
       },
@@ -80,7 +66,7 @@
       "league": "A-League",
       "kickoff": "2027-01-01T08:00:00+00:00",
       "probabilities": {
-        "1": 61.3,
+        "1": 61.2,
         "X": 19.7,
         "2": 19.1
       },
@@ -94,9 +80,9 @@
       "league": "Championship",
       "kickoff": "2027-01-01T12:30:00+00:00",
       "probabilities": {
-        "1": 28.0,
+        "1": 27.5,
         "X": 25.8,
-        "2": 46.2
+        "2": 46.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27408/millwall-vs-wolves-2027-01-01"
@@ -150,9 +136,9 @@
       "league": "Championship",
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
-        "1": 49.6,
-        "X": 21.9,
-        "2": 28.4
+        "1": 49.2,
+        "X": 22.1,
+        "2": 28.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27404/southampton-vs-cardiff-2027-01-01"
@@ -164,8 +150,8 @@
       "league": "Championship",
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
-        "1": 54.8,
-        "X": 25.0,
+        "1": 53.9,
+        "X": 25.9,
         "2": 20.2
       },
       "qualified": [],
@@ -178,9 +164,9 @@
       "league": "Championship",
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
-        "1": 17.5,
-        "X": 22.4,
-        "2": 60.1
+        "1": 18.5,
+        "X": 22.9,
+        "2": 58.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27407/bristol-city-vs-west-ham-2027-01-01"
@@ -192,9 +178,9 @@
       "league": "Championship",
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
-        "1": 42.9,
-        "X": 27.9,
-        "2": 29.3
+        "1": 43.6,
+        "X": 27.4,
+        "2": 29.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27409/west-brom-vs-stoke-city-2027-01-01"
@@ -207,8 +193,8 @@
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
         "1": 41.5,
-        "X": 27.0,
-        "2": 31.5
+        "X": 26.9,
+        "2": 31.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27410/derby-vs-blackburn-2027-01-01"
@@ -220,14 +206,14 @@
       "league": "Championship",
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
-        "1": 76.1,
+        "1": 76.0,
         "X": 14.4,
         "2": 9.5
       },
       "qualified": [
         {
           "market": "1",
-          "probability": 76.1
+          "probability": 76.0
         }
       ],
       "source_url": "https://tipsaudit.com/match/27411/middlesbrough-vs-preston-2027-01-01"
@@ -254,7 +240,7 @@
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
         "1": 62.9,
-        "X": 21.0,
+        "X": 21.1,
         "2": 16.1
       },
       "qualified": [],
@@ -267,9 +253,9 @@
       "league": "Championship",
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
-        "1": 50.1,
-        "X": 26.1,
-        "2": 23.8
+        "1": 49.7,
+        "X": 26.8,
+        "2": 23.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27414/wrexham-vs-bolton-2027-01-01"
@@ -309,9 +295,9 @@
       "league": "League One",
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
-        "1": 27.2,
-        "X": 25.8,
-        "2": 47.0
+        "1": 29.7,
+        "X": 26.2,
+        "2": 44.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27417/sheffield-wednesday-vs-huddersfield-2027-01-01"
@@ -393,9 +379,9 @@
       "league": "League One",
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
-        "1": 31.7,
-        "X": 27.9,
-        "2": 40.4
+        "1": 30.3,
+        "X": 27.8,
+        "2": 41.9
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27425/bromley-vs-stevenage-2027-01-01"
@@ -435,9 +421,9 @@
       "league": "League Two",
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
-        "1": 46.8,
-        "X": 27.9,
-        "2": 25.4
+        "1": 47.0,
+        "X": 27.7,
+        "2": 25.2
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27431/port-vale-vs-fleetwood-town-2027-01-01"
@@ -463,9 +449,9 @@
       "league": "League Two",
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
-        "1": 48.9,
-        "X": 26.7,
-        "2": 24.4
+        "1": 46.9,
+        "X": 27.1,
+        "2": 26.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27433/accrington-st-vs-shrewsbury-2027-01-01"
@@ -477,9 +463,9 @@
       "league": "League Two",
       "kickoff": "2027-01-01T15:00:00+00:00",
       "probabilities": {
-        "1": 39.8,
-        "X": 30.3,
-        "2": 29.8
+        "1": 39.0,
+        "X": 30.4,
+        "2": 30.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27434/colchester-vs-rotherham-2027-01-01"
@@ -547,9 +533,9 @@
       "league": "Saudi Pro League",
       "kickoff": "2027-01-01T16:30:00+00:00",
       "probabilities": {
-        "1": 26.2,
-        "X": 26.0,
-        "2": 47.9
+        "1": 24.6,
+        "X": 25.1,
+        "2": 50.2
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/23107/al-nassr-vs-al-hilal-saudi-fc-2027-01-01"
@@ -561,9 +547,9 @@
       "league": "Championship",
       "kickoff": "2027-01-01T17:30:00+00:00",
       "probabilities": {
-        "1": 29.9,
-        "X": 27.6,
-        "2": 42.5
+        "1": 29.8,
+        "X": 27.9,
+        "2": 42.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27405/burnley-vs-sheffield-utd-2027-01-01"
@@ -575,9 +561,9 @@
       "league": "Premier League",
       "kickoff": "2027-01-01T20:00:00+00:00",
       "probabilities": {
-        "1": 53.2,
-        "X": 26.5,
-        "2": 20.2
+        "1": 53.5,
+        "X": 26.4,
+        "2": 20.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27647/leeds-vs-everton-2027-01-01"
@@ -589,9 +575,9 @@
       "league": "A-League",
       "kickoff": "2027-01-02T04:00:00+00:00",
       "probabilities": {
-        "1": 52.4,
-        "X": 22.1,
-        "2": 25.5
+        "1": 49.1,
+        "X": 22.5,
+        "2": 28.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27439/wellington-phoenix-vs-newcastle-jets-2027-01-02"
@@ -617,9 +603,9 @@
       "league": "Serie A",
       "kickoff": "2027-01-02T11:30:00+00:00",
       "probabilities": {
-        "1": 35.1,
-        "X": 32.1,
-        "2": 32.8
+        "1": 35.0,
+        "X": 32.3,
+        "2": 32.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27478/cagliari-vs-genoa-2027-01-02"
@@ -632,8 +618,8 @@
       "kickoff": "2027-01-02T12:30:00+00:00",
       "probabilities": {
         "1": 53.9,
-        "X": 22.3,
-        "2": 23.8
+        "X": 22.4,
+        "2": 23.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27648/brighton-vs-manchester-united-2027-01-02"
@@ -645,9 +631,9 @@
       "league": "Scottish Premiership",
       "kickoff": "2027-01-02T12:30:00+00:00",
       "probabilities": {
-        "1": 33.1,
+        "1": 31.6,
         "X": 25.9,
-        "2": 41.0
+        "2": 42.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27479/dundee-vs-dundee-utd-2027-01-02"
@@ -673,9 +659,9 @@
       "league": "La Liga",
       "kickoff": "2027-01-02T13:00:00+00:00",
       "probabilities": {
-        "1": 19.0,
+        "1": 19.1,
         "X": 23.2,
-        "2": 57.7
+        "2": 57.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27481/rayo-vallecano-vs-atletico-madrid-2027-01-02"
@@ -701,8 +687,8 @@
       "league": "Serie A",
       "kickoff": "2027-01-02T14:00:00+00:00",
       "probabilities": {
-        "1": 27.7,
-        "X": 24.1,
+        "1": 27.5,
+        "X": 24.2,
         "2": 48.2
       },
       "qualified": [],
@@ -715,9 +701,9 @@
       "league": "Serie A",
       "kickoff": "2027-01-02T14:00:00+00:00",
       "probabilities": {
-        "1": 42.1,
-        "X": 29.5,
-        "2": 28.5
+        "1": 42.2,
+        "X": 29.4,
+        "2": 28.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27483/torino-vs-venezia-2027-01-02"
@@ -743,14 +729,14 @@
       "league": "Premier League",
       "kickoff": "2027-01-02T15:00:00+00:00",
       "probabilities": {
-        "1": 82.9,
-        "X": 11.1,
-        "2": 6.0
+        "1": 83.8,
+        "X": 10.6,
+        "2": 5.5
       },
       "qualified": [
         {
           "market": "1",
-          "probability": 82.9
+          "probability": 83.8
         }
       ],
       "source_url": "https://tipsaudit.com/match/27649/arsenal-vs-ipswich-2027-01-02"
@@ -762,7 +748,7 @@
       "league": "Premier League",
       "kickoff": "2027-01-02T15:00:00+00:00",
       "probabilities": {
-        "1": 60.3,
+        "1": 60.2,
         "X": 21.3,
         "2": 18.4
       },
@@ -776,14 +762,14 @@
       "league": "Premier League",
       "kickoff": "2027-01-02T15:00:00+00:00",
       "probabilities": {
-        "1": 78.8,
+        "1": 79.0,
         "X": 12.8,
-        "2": 8.4
+        "2": 8.3
       },
       "qualified": [
         {
           "market": "1",
-          "probability": 78.8
+          "probability": 79.0
         }
       ],
       "source_url": "https://tipsaudit.com/match/27651/liverpool-vs-coventry-2027-01-02"
@@ -795,8 +781,8 @@
       "league": "Premier League",
       "kickoff": "2027-01-02T15:00:00+00:00",
       "probabilities": {
-        "1": 51.3,
-        "X": 26.8,
+        "1": 51.8,
+        "X": 26.2,
         "2": 21.9
       },
       "qualified": [],
@@ -809,9 +795,9 @@
       "league": "Premier League",
       "kickoff": "2027-01-02T15:00:00+00:00",
       "probabilities": {
-        "1": 48.2,
-        "X": 28.4,
-        "2": 23.4
+        "1": 48.4,
+        "X": 28.3,
+        "2": 23.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27653/sunderland-vs-hull-city-2027-01-02"
@@ -917,9 +903,9 @@
       "league": "Scottish Premiership",
       "kickoff": "2027-01-02T15:00:00+00:00",
       "probabilities": {
-        "1": 48.9,
-        "X": 25.3,
-        "2": 25.8
+        "1": 48.4,
+        "X": 25.2,
+        "2": 26.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27485/motherwell-vs-st-johnstone-2027-01-02"
@@ -931,9 +917,9 @@
       "league": "Scottish Premiership",
       "kickoff": "2027-01-02T15:00:00+00:00",
       "probabilities": {
-        "1": 29.3,
-        "X": 26.6,
-        "2": 44.1
+        "1": 30.6,
+        "X": 26.8,
+        "2": 42.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27486/falkirk-vs-hibernian-2027-01-02"
@@ -945,9 +931,9 @@
       "league": "Segunda Division",
       "kickoff": "2027-01-02T15:15:00+00:00",
       "probabilities": {
-        "1": 50.5,
-        "X": 25.9,
-        "2": 23.6
+        "1": 51.5,
+        "X": 25.3,
+        "2": 23.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27667/girona-vs-sabadell-2027-01-02"
@@ -973,9 +959,9 @@
       "league": "Ligue 1",
       "kickoff": "2027-01-02T16:00:00+00:00",
       "probabilities": {
-        "1": 36.4,
-        "X": 26.2,
-        "2": 37.4
+        "1": 35.4,
+        "X": 26.3,
+        "2": 38.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27488/stade-brestois-29-vs-marseille-2027-01-02"
@@ -1048,9 +1034,9 @@
       "league": "Premier League",
       "kickoff": "2027-01-02T17:30:00+00:00",
       "probabilities": {
-        "1": 41.5,
-        "X": 25.6,
-        "2": 32.9
+        "1": 41.9,
+        "X": 25.1,
+        "2": 33.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27762/bournemouth-vs-aston-villa-2027-01-02"
@@ -1076,9 +1062,9 @@
       "league": "Ligue 2",
       "kickoff": "2027-01-02T18:00:00+00:00",
       "probabilities": {
-        "1": 35.2,
-        "X": 26.5,
-        "2": 38.2
+        "1": 33.2,
+        "X": 27.9,
+        "2": 38.9
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27492/dijon-vs-nantes-2027-01-02"
@@ -1132,9 +1118,9 @@
       "league": "Ligue 2",
       "kickoff": "2027-01-02T18:00:00+00:00",
       "probabilities": {
-        "1": 39.4,
+        "1": 37.6,
         "X": 27.3,
-        "2": 33.3
+        "2": 35.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27497/dunkerque-vs-boulogne-2027-01-02"
@@ -1146,9 +1132,9 @@
       "league": "Serie A",
       "kickoff": "2027-01-02T19:45:00+00:00",
       "probabilities": {
-        "1": 19.6,
-        "X": 24.7,
-        "2": 55.7
+        "1": 20.2,
+        "X": 25.0,
+        "2": 54.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27498/monza-vs-ac-milan-2027-01-02"
@@ -1174,8 +1160,8 @@
       "league": "Ligue 1",
       "kickoff": "2027-01-02T20:00:00+00:00",
       "probabilities": {
-        "1": 57.1,
-        "X": 24.9,
+        "1": 57.0,
+        "X": 25.0,
         "2": 18.0
       },
       "qualified": [],
@@ -1202,9 +1188,9 @@
       "league": "Ligue 1",
       "kickoff": "2027-01-02T20:00:00+00:00",
       "probabilities": {
-        "1": 65.2,
-        "X": 20.2,
-        "2": 14.6
+        "1": 65.6,
+        "X": 20.0,
+        "2": 14.4
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27501/toulouse-vs-angers-2027-01-02"
@@ -1268,9 +1254,9 @@
       "league": "A-League",
       "kickoff": "2027-01-03T06:00:00+00:00",
       "probabilities": {
-        "1": 56.4,
+        "1": 56.1,
         "X": 23.1,
-        "2": 20.5
+        "2": 20.7
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27505/melbourne-victory-vs-perth-glory-2027-01-03"
@@ -1282,14 +1268,14 @@
       "league": "Serie A",
       "kickoff": "2027-01-03T11:30:00+00:00",
       "probabilities": {
-        "1": 79.5,
-        "X": 11.9,
-        "2": 8.6
+        "1": 80.2,
+        "X": 11.6,
+        "2": 8.2
       },
       "qualified": [
         {
           "market": "1",
-          "probability": 79.5
+          "probability": 80.2
         }
       ],
       "source_url": "https://tipsaudit.com/match/27654/inter-vs-sassuolo-2027-01-03"
@@ -1301,9 +1287,9 @@
       "league": "Scottish Premiership",
       "kickoff": "2027-01-03T12:00:00+00:00",
       "probabilities": {
-        "1": 53.0,
-        "X": 24.2,
-        "2": 22.9
+        "1": 54.5,
+        "X": 23.5,
+        "2": 22.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27655/rangers-vs-celtic-2027-01-03"
@@ -1343,9 +1329,9 @@
       "league": "Serie A",
       "kickoff": "2027-01-03T14:00:00+00:00",
       "probabilities": {
-        "1": 27.7,
+        "1": 27.5,
         "X": 25.7,
-        "2": 46.5
+        "2": 46.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27657/udinese-vs-atalanta-2027-01-03"
@@ -1390,9 +1376,9 @@
       "league": "Premier League",
       "kickoff": "2027-01-03T14:00:00+00:00",
       "probabilities": {
-        "1": 54.8,
+        "1": 55.1,
         "X": 22.6,
-        "2": 22.6
+        "2": 22.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27763/chelsea-vs-newcastle-2027-01-03"
@@ -1404,9 +1390,9 @@
       "league": "Scottish Premiership",
       "kickoff": "2027-01-03T14:30:00+00:00",
       "probabilities": {
-        "1": 40.8,
-        "X": 27.7,
-        "2": 31.4
+        "1": 38.6,
+        "X": 27.3,
+        "2": 34.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27660/st-mirren-vs-aberdeen-2027-01-03"
@@ -1500,7 +1486,7 @@
       "probabilities": {
         "1": 58.0,
         "X": 21.6,
-        "2": 20.4
+        "2": 20.3
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27764/manchester-city-vs-tottenham-2027-01-03"
@@ -1512,9 +1498,9 @@
       "league": "Serie A",
       "kickoff": "2027-01-03T17:00:00+00:00",
       "probabilities": {
-        "1": 11.7,
-        "X": 18.4,
-        "2": 69.8
+        "1": 12.3,
+        "X": 18.9,
+        "2": 68.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27676/parma-vs-napoli-2027-01-03"
@@ -1568,9 +1554,9 @@
       "league": "La Liga",
       "kickoff": "2027-01-03T17:30:00+00:00",
       "probabilities": {
-        "1": 22.4,
-        "X": 20.9,
-        "2": 56.7
+        "1": 22.3,
+        "X": 20.7,
+        "2": 57.0
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27678/racing-santander-vs-athletic-club-2027-01-03"
@@ -1582,9 +1568,9 @@
       "league": "Serie A",
       "kickoff": "2027-01-03T19:45:00+00:00",
       "probabilities": {
-        "1": 23.0,
-        "X": 28.1,
-        "2": 48.9
+        "1": 22.6,
+        "X": 27.9,
+        "2": 49.5
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27679/bologna-vs-juventus-2027-01-03"
@@ -1596,9 +1582,9 @@
       "league": "Ligue 1",
       "kickoff": "2027-01-03T19:45:00+00:00",
       "probabilities": {
-        "1": 19.0,
-        "X": 20.3,
-        "2": 60.6
+        "1": 18.8,
+        "X": 20.2,
+        "2": 61.1
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27680/lens-vs-paris-saint-germain-2027-01-03"
@@ -1624,9 +1610,9 @@
       "league": "La Liga",
       "kickoff": "2027-01-03T20:00:00+00:00",
       "probabilities": {
-        "1": 50.8,
-        "X": 26.7,
-        "2": 22.5
+        "1": 50.2,
+        "X": 26.6,
+        "2": 23.2
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27681/celta-vigo-vs-deportivo-la-coruna-2027-01-03"
@@ -1652,9 +1638,9 @@
       "league": "Segunda Division",
       "kickoff": "2027-01-04T18:00:00+00:00",
       "probabilities": {
-        "1": 56.4,
-        "X": 23.8,
-        "2": 19.8
+        "1": 54.9,
+        "X": 24.3,
+        "2": 20.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27670/leganes-vs-celta-de-vigo-ii-2027-01-04"
@@ -1680,9 +1666,9 @@
       "league": "Segunda Division",
       "kickoff": "2027-01-04T20:00:00+00:00",
       "probabilities": {
-        "1": 57.1,
-        "X": 23.9,
-        "2": 19.0
+        "1": 57.5,
+        "X": 23.8,
+        "2": 18.8
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27666/eldense-vs-ad-ceuta-fc-2027-01-04"
@@ -1694,9 +1680,9 @@
       "league": "La Liga",
       "kickoff": "2027-01-04T20:00:00+00:00",
       "probabilities": {
-        "1": 57.8,
-        "X": 22.3,
-        "2": 20.0
+        "1": 57.4,
+        "X": 22.4,
+        "2": 20.2
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27766/real-betis-vs-alaves-2027-01-04"
@@ -1736,9 +1722,9 @@
       "league": "Premier League",
       "kickoff": "2027-01-05T19:30:00+00:00",
       "probabilities": {
-        "1": 64.6,
-        "X": 19.9,
-        "2": 15.6
+        "1": 62.9,
+        "X": 20.5,
+        "2": 16.6
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27916/arsenal-vs-brentford-2027-01-05"
@@ -1764,12 +1750,26 @@
       "league": "Premier League",
       "kickoff": "2027-01-05T19:30:00+00:00",
       "probabilities": {
-        "1": 34.0,
+        "1": 33.5,
         "X": 26.6,
-        "2": 39.4
+        "2": 39.9
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27918/everton-vs-aston-villa-2027-01-05"
+    },
+    {
+      "fixture_id": 27977,
+      "home": "Nottingham Forest",
+      "away": "Hull City",
+      "league": "Premier League",
+      "kickoff": "2027-01-05T19:30:00+00:00",
+      "probabilities": {
+        "1": 62.1,
+        "X": 22.2,
+        "2": 15.8
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/27977/nottingham-forest-vs-hull-city-2027-01-05"
     },
     {
       "fixture_id": 27791,
@@ -1784,6 +1784,20 @@
       },
       "qualified": [],
       "source_url": "https://tipsaudit.com/match/27791/ac-milan-vs-fiorentina-2027-01-05"
+    },
+    {
+      "fixture_id": 27978,
+      "home": "Sunderland",
+      "away": "Liverpool",
+      "league": "Premier League",
+      "kickoff": "2027-01-05T20:15:00+00:00",
+      "probabilities": {
+        "1": 19.3,
+        "X": 22.8,
+        "2": 57.9
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/27978/sunderland-vs-liverpool-2027-01-05"
     },
     {
       "fixture_id": 27919,
@@ -1842,6 +1856,48 @@
       "source_url": "https://tipsaudit.com/match/27922/atalanta-vs-como-2027-01-06"
     },
     {
+      "fixture_id": 27979,
+      "home": "Crystal Palace",
+      "away": "Chelsea",
+      "league": "Premier League",
+      "kickoff": "2027-01-06T19:30:00+00:00",
+      "probabilities": {
+        "1": 21.7,
+        "X": 24.0,
+        "2": 54.3
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/27979/crystal-palace-vs-chelsea-2027-01-06"
+    },
+    {
+      "fixture_id": 27980,
+      "home": "Fulham",
+      "away": "Tottenham",
+      "league": "Premier League",
+      "kickoff": "2027-01-06T19:30:00+00:00",
+      "probabilities": {
+        "1": 27.6,
+        "X": 25.9,
+        "2": 46.5
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/27980/fulham-vs-tottenham-2027-01-06"
+    },
+    {
+      "fixture_id": 27981,
+      "home": "Ipswich",
+      "away": "Coventry",
+      "league": "Premier League",
+      "kickoff": "2027-01-06T19:30:00+00:00",
+      "probabilities": {
+        "1": 45.3,
+        "X": 26.3,
+        "2": 28.4
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/27981/ipswich-vs-coventry-2027-01-06"
+    },
+    {
       "fixture_id": 27924,
       "home": "Lazio",
       "away": "Inter",
@@ -1856,18 +1912,74 @@
       "source_url": "https://tipsaudit.com/match/27924/lazio-vs-inter-2027-01-06"
     },
     {
+      "fixture_id": 27982,
+      "home": "Leeds",
+      "away": "Manchester City",
+      "league": "Premier League",
+      "kickoff": "2027-01-06T20:15:00+00:00",
+      "probabilities": {
+        "1": 28.0,
+        "X": 25.3,
+        "2": 46.7
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/27982/leeds-vs-manchester-city-2027-01-06"
+    },
+    {
+      "fixture_id": 27983,
+      "home": "Sassuolo",
+      "away": "Udinese",
+      "league": "Serie A",
+      "kickoff": "2027-01-07T17:30:00+00:00",
+      "probabilities": {
+        "1": 42.1,
+        "X": 27.3,
+        "2": 30.6
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/27983/sassuolo-vs-udinese-2027-01-07"
+    },
+    {
+      "fixture_id": 27986,
+      "home": "Napoli",
+      "away": "Cagliari",
+      "league": "Serie A",
+      "kickoff": "2027-01-07T19:45:00+00:00",
+      "probabilities": {
+        "1": 69.9,
+        "X": 18.5,
+        "2": 11.6
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/27986/napoli-vs-cagliari-2027-01-07"
+    },
+    {
+      "fixture_id": 27989,
+      "home": "Manchester United",
+      "away": "Newcastle",
+      "league": "Premier League",
+      "kickoff": "2027-01-07T20:00:00+00:00",
+      "probabilities": {
+        "1": 45.1,
+        "X": 24.9,
+        "2": 29.9
+      },
+      "qualified": [],
+      "source_url": "https://tipsaudit.com/match/27989/manchester-united-vs-newcastle-2027-01-07"
+    },
+    {
       "fixture_id": 19219,
       "home": "Ústí nad Labem",
       "away": "Hanácká",
       "league": "Czech FNL",
-      "kickoff": "2027-03-31T16:00:00+00:00",
+      "kickoff": "2027-02-26T17:00:00+00:00",
       "probabilities": {
         "1": 57.9,
         "X": 21.7,
         "2": 20.4
       },
       "qualified": [],
-      "source_url": "https://tipsaudit.com/match/19219/usti-nad-labem-vs-hanacka-2027-03-31"
+      "source_url": "https://tipsaudit.com/match/19219/usti-nad-labem-vs-hanacka-2027-02-26"
     }
   ]
 }
